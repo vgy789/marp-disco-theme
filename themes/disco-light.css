@@ -1,0 +1,122 @@
+/* @theme disco-light */
+@import "default";
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fira+Sans+Condensed:ital,wght@0,400;0,700;1,400&display=swap');
+
+:root {
+  --font-heading: "Bebas Neue", "Arial Narrow", sans-serif;
+  --font-body: "Fira Sans Condensed", sans-serif;
+
+  --color-background: #F5EEDC;
+  --color-text: #3D352A;
+  --color-heading: #A54A4A;
+  --color-accent: #ffd900; 
+  --color-link: #4A6EA5;
+  --color-background-blockquote: #EAE4D3;
+  --color-background-code: #E0D8B3;
+}
+
+section {
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  padding: 50px;
+
+  background-image: linear-gradient(rgba(0,0,0,0.03) 1px, transparent 1px), linear-gradient(to right, rgba(0,0,0,0.03) 1px, transparent 1px);
+  background-size: 25px 25px;
+}
+
+/* --- HEADINGS --- */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--color-heading);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 400;
+  text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.15); /* Softer shadow for light bg */
+  margin-bottom: 0.5em;
+  line-height: 1.1;
+}
+
+h1 { font-size: 4em; }
+h2 { font-size: 2.5em; }
+h3 { font-size: 1.8em; }
+
+h1 strong, h2 strong, h3 strong {
+  color: #8B3A3A; /* Darker red for emphasis */
+  text-shadow: none;
+}
+
+/* --- GENERAL STYLING --- */
+a {
+  color: var(--color-link);
+  text-decoration: none;
+  border-bottom: 1px solid var(--color-link);
+  transition: all 0.2s ease-in-out;
+}
+
+a:hover {
+  background-color: var(--color-link);
+  color: var(--color-background);
+}
+
+header, footer {
+  font-family: var(--font-body);
+  color: var(--color-text);
+  opacity: 0.7;
+  font-size: 0.8em;
+  border-color: var(--color-text);
+}
+
+blockquote {
+  background: var(--color-background-blockquote);
+  border-left: 10px solid var(--color-heading);
+  margin: 1.5em 0;
+  padding: 1em;
+  font-style: italic;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+
+pre, code {
+  font-family: 'Fira Code', 'Courier New', Courier, monospace;
+  background: var(--color-background-code);
+  color: var(--color-text);
+  border: 1px solid rgba(0,0,0,0.1);
+  border-radius: 4px;
+}
+
+mark {
+  background-color: var(--color-accent);
+  color: inherit;
+  padding: 0px 4px;
+}
+
+img {
+  filter: sepia(0.3) saturate(0.8) brightness(0.95);
+  border: 12px solid #fff;
+  outline: 1px solid #ccc;
+  box-shadow: 3px 3px 10px rgba(0,0,0,0.2);
+}
+
+/* --- INVERT CLASS (BACK TO DARK MODE) --- */
+/* A slide with this class will use the original dark theme */
+section.invert {
+  background-color: #1A2D2D;
+  color: #F5EEDC;
+}
+
+section.invert h1, section.invert h2, section.invert h3 {
+  color: #D7A04D;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+section.invert a {
+  color: #D7A04D;
+}
+section.invert a:hover {
+background-color: #D7A04D;
+color: #1A2D2D;
+}
+section.invert mark {
+  background-color: #C77DD4;
+  color: #FFFFFF;
+}

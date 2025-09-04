@@ -1,0 +1,127 @@
+/* @theme disco-dark */
+@import "default";
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fira+Sans:ital,wght@0,400;0,700;1,400&display=swap');
+
+:root {
+  --font-heading: "Bebas Neue", "Arial Narrow", sans-serif;
+  --font-body: "Fira Sans", sans-serif;
+
+  --color-background: #1A2D2D;
+  --color-text: #F5EEDC;
+  --color-heading: #D7A04D;
+  --color-accent: #C77DD4;
+  --color-link: #D7A04D;
+  --color-background-code: #111e1e;
+  --color-background-blockquote: #00000030;
+}
+
+section {
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  padding: 50px;
+
+  background-image: linear-gradient(rgba(0, 0, 0, 0.05) 1px, transparent 1px), linear-gradient(to right, rgba(0, 0, 0, 0.05) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* --- HEADINGS --- */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  color: var(--color-heading);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-weight: 400; /* Bebas Neue is a naturally bold font */
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+  margin-bottom: 0.5em;
+  line-height: 1.1;
+}
+
+h1 {
+  font-size: 4em; /* Was 3.5em */
+}
+
+h2 {
+  font-size: 2.5em;
+}
+
+h3 {
+  font-size: 1.8em;
+}
+
+/* Allow bolding to add more visual weight, as requested in the example */
+h1 strong, h2 strong, h3 strong {
+  /* Bebas Neue doesn't have a heavier weight, so we fake it with shadow/outline */
+  color: #FFD27D; /* A slightly brighter yellow */
+  text-shadow: 2px 2px 0px #000, -1px -1px 0px #000, 1px -1px 0px #000, -1px 1px 0px #000, 1px 1px 0px #000;
+}
+
+
+/* --- GENERAL STYLING --- */
+a {
+  color: var(--color-link);
+  text-decoration: none;
+  border-bottom: 2px dotted rgba(215, 160, 77, 0.5);
+  transition: all 0.2s ease-in-out;
+}
+
+a:hover {
+  color: var(--color-text);
+  border-bottom: 2px solid var(--color-link);
+}
+
+header, footer {
+  font-family: var(--font-body);
+  color: var(--color-text);
+  opacity: 0.6;
+  font-size: 0.8em;
+  border-color: var(--color-heading);
+}
+
+blockquote {
+  background: var(--color-background-blockquote);
+  border-left: 10px solid var(--color-heading);
+  margin: 1.5em 0;
+  padding: 1em;
+  font-style: italic;
+}
+
+pre, code {
+  font-family: 'Fira Code', 'Courier New', Courier, monospace;
+  background: var(--color-background-code);
+  color: #a0d9a0;
+  border-radius: 4px;
+}
+
+mark {
+  background-color: var(--color-accent);
+  color: #FFFFFF;
+  padding: 2px 4px;
+  border-radius: 2px;
+}
+
+img {
+  filter: sepia(0.2) saturate(0.9) brightness(0.9);
+  border: 10px solid #111;
+  box-shadow: 5px 5px 15px rgba(0,0,0,0.5);
+}
+
+/* --- INVERTED CLASS --- */
+section.invert {
+  background-color: var(--color-text);
+  color: var(--color-background);
+}
+
+section.invert h1, section.invert h2, section.invert h3,
+section.invert h4, section.invert h5, section.invert h6 {
+  color: #a54a4a;
+}
+
+section.invert strong {
+  color: #d15c5c;
+  text-shadow: none;
+}
+
+section.invert a {
+  color: #a54a4a;
+}
